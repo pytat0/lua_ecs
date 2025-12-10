@@ -1,0 +1,4 @@
+return {
+    width = 640,
+    height = 640,
+}

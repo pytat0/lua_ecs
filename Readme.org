@@ -1,0 +1,10 @@
+* A simple ECS in Lua
+An attempt to make a simple ECS system without third-party libraries
+
+** Requirements
+[[https://www.love2d.org/]]
+
+** Run
+#+begin_src shell
+love .
+#+end_src
